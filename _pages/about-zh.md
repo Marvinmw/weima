@@ -10,7 +10,7 @@ lang: zh
 
 # [马威 (Wei Ma)，博士](https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en)
 
-我是马威，现任瑞典布莱金厄理工学院（BTH）软件工程副高级讲师（长聘轨），也是 ELLIIT 成员。我的研究结合软件工程、人工智能与网络安全。
+我是马威，2026 年 5 月加入瑞典布莱金厄理工学院（BTH），现任软件工程副高级讲师（长聘轨），也是 ELLIIT 成员。我的研究结合软件工程、人工智能与网络安全。
 
 我关注一个问题：**当 AI 能力越来越强，软件能自主做的决定越来越多，怎样才能让软件真正变得更可靠、更安全？** 我从两个相互关联的方向研究这个问题。
 
@@ -37,7 +37,13 @@ lang: zh
 
 ## 学术经历
 
-我在卢森堡大学获得博士学位，师从 [Yves Le Traon 教授](https://scholar.google.com.sg/citations?user=DmGlmNEAAAAJ&hl=en&inst=14102473421921925766) 和 [Mike Papadakis 教授](https://scholar.google.com/citations?user=4O3EolUAAAAJ&hl=el&inst=14102473421921925766)。2022 年在卢森堡大学从事博士后研究，随后在南洋理工大学（2022–2024）和新加坡管理大学（2024–2026）工作，2026 年加入 BTH。
+我在卢森堡大学获得博士学位，师从 [Yves Le Traon 教授](https://scholar.google.com.sg/citations?user=DmGlmNEAAAAJ&hl=en&inst=14102473421921925766) 和 [Mike Papadakis 教授](https://scholar.google.com/citations?user=4O3EolUAAAAJ&hl=el&inst=14102473421921925766)。
+
+### 博士后研究经历
+
+- **新加坡管理大学（SMU）** · 研究科学家（Research Scientist），2024 年 10 月至 2026 年 5 月。与 [Lingxiao Jiang 教授](https://scholar.google.com.sg/citations?user=0hssXLPZL2YC&hl=en&inst=14102473421921925766) 合作开展软件安全研究。
+- **南洋理工大学（NTU）** · 研究员（Research Fellow），2022 年 10 月至 2024 年 10 月。与 [Yang Liu 教授](https://scholar.google.com.sg/citations?user=_Pvgwd0AAAAJ&hl=en&inst=14102473421921925766) 和 [Yi Li 教授](https://scholar.google.ca/citations?user=B61QIUIAAAAJ) 合作开展软件安全研究。
+- **卢森堡大学** · 博士后研究员，2022 年。
 
 ### 获奖论文
 

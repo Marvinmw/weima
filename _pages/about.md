@@ -11,7 +11,7 @@ redirect_from:
 
 # [Wei Ma, Ph.D.](https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en)
 
-I am a tenure-track Associate Senior Lecturer in Software Engineering at Blekinge Institute of Technology (BTH), Sweden, and a faculty member of ELLIIT. My research spans software engineering, AI and cybersecurity.
+I am a tenure-track Associate Senior Lecturer in Software Engineering at Blekinge Institute of Technology (BTH), Sweden, and a faculty member of ELLIIT. I joined BTH in May 2026. My research spans software engineering, AI and cybersecurity.
 
 **When do more capable AI models and more autonomous software lead to safer, more reliable systems?** I study this question from two closely related perspectives.
 
@@ -38,7 +38,13 @@ Studying these decisions also helps us improve AI. Recurring misunderstandings s
 
 ## Academic background
 
-I earned my Ph.D. at the University of Luxembourg under [Prof. Yves Le Traon](https://scholar.google.com.sg/citations?user=DmGlmNEAAAAJ&hl=en&inst=14102473421921925766) and [Prof. Mike Papadakis](https://scholar.google.com/citations?user=4O3EolUAAAAJ&hl=el&inst=14102473421921925766). After a postdoctoral appointment in Luxembourg in 2022, I was a Research Fellow at Nanyang Technological University (2022–2024) and a Research Scientist at Singapore Management University (2024–2026). I joined BTH in 2026.
+I earned my Ph.D. at the University of Luxembourg under [Prof. Yves Le Traon](https://scholar.google.com.sg/citations?user=DmGlmNEAAAAJ&hl=en&inst=14102473421921925766) and [Prof. Mike Papadakis](https://scholar.google.com/citations?user=4O3EolUAAAAJ&hl=el&inst=14102473421921925766).
+
+### Postdoctoral research
+
+- **Singapore Management University (SMU)** · Research Scientist, October 2024 – May 2026. I worked on software security with [Prof. Lingxiao Jiang](https://scholar.google.com.sg/citations?user=0hssXLPZL2YC&hl=en&inst=14102473421921925766).
+- **Nanyang Technological University (NTU)** · Research Fellow, October 2022 – October 2024. I worked on software security with [Prof. Yang Liu](https://scholar.google.com.sg/citations?user=_Pvgwd0AAAAJ&hl=en&inst=14102473421921925766) and [Prof. Yi Li](https://scholar.google.ca/citations?user=B61QIUIAAAAJ).
+- **University of Luxembourg** · Postdoctoral Researcher, 2022.
 
 ### Paper awards
 
