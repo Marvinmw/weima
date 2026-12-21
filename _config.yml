@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Wei Ma"
 title_separator          : "-"
 name                     : &name "Wei Ma"
-description              : &description "Research Fellow, Singapore Management University"
+description              : &description "Wei Ma, Associate Senior Lecturer in Software Engineering at Blekinge Institute of Technology. Research in AI for SE, SE for AI, software quality and cybersecurity."
 url                      : https://marvinmw.github.io/weima # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Marvinmw/weima"
@@ -79,8 +79,7 @@ analytics:
 author:
   name             : "Wei Ma"
   avatar           : "weima.jpg"
-  bio              : "A Coder, A Researcher, A Scientist"
-  location         : "Singapore"
+  bio              : "Associate Senior Lecturer in Software Engineering at BTH"
   employer         : 
   googlescholar    : "https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en"
   email            : "weima93@gmail.com"

@@ -1,28 +1,38 @@
 ---
 permalink: /
 title: ""
-excerpt: ""
+excerpt: "Wei Ma, Associate Senior Lecturer in Software Engineering at Blekinge Institute of Technology. Research in AI for SE, SE for AI, software quality and cybersecurity."
 author_profile: true
 redirect_from: 
   - /about/
   - /about.html
 ---
-<p align="right"><a href="/zh/">中文</a></p>
+<p align="right"><a href="{{ site.url }}{{ site.baseurl }}/zh/">中文</a></p>
 
 # [Wei Ma, Ph.D.](https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en)
 
-I am an **Associate Senior Lecturer (Tenure Track) in Software Engineering at Blekinge Institute of Technology (BTH), Sweden**, and an ELLIIT faculty member. ELLIIT is Sweden's national strategic research environment in IT and mobile communications. My research lies at the intersection of AI for Software Engineering and cybersecurity, focused on the trustworthiness of software when large language models participate in its development and operation.
+I am an **Associate Senior Lecturer (Tenure Track) in Software Engineering at Blekinge Institute of Technology (BTH), Sweden**, and an ELLIIT faculty member. ELLIIT is Sweden's national strategic research environment in IT and mobile communications.
 
-My first-author paper *Test Selection for Deep Learning Systems* received the **ACM TOSEM Outstanding Paper Award in 5 Years (2026)** — one paper selected from all those published in the journal across five years. Other awards include Best Paper at ICSE 2025 Industry Track, Best Paper at ML4CS 2025, and an IEEE Computer Society TCSE Distinguished Paper Award at ICSME 2020. My work has been cited **1,700+ times** (h-index 19) and appears in ICSE, FSE, ISSTA, ASE, TOSEM, TSE, TIFS, EMSE, and IJCAI — including two papers at ICSE 2026.
+My research connects **AI for Software Engineering (AI for SE)** and **Software Engineering for AI (SE for AI)**. I study when more capable AI and greater software autonomy lead to safer, more reliable systems.
 
-I build practical systems. MazeBreaker breaks LLM safety defenses with multi-agent reinforcement learning. AgentGuard hunts package-confusion supply-chain attacks in the wild. CKGFuzzer turns code knowledge graphs into production-ready fuzz drivers and won an industry best-paper award. My LLM-based smart-contract auditor has found real vulnerabilities in deployed DeFi protocols. This work spans program analysis, AI-driven software security, smart-contract auditing and DeFi governance, large-scale fuzzing and vulnerability detection, and mutation testing for trustworthy AI.
+My work began with software testing and program analysis. Across many projects, models can learn from the designs people choose and how the resulting software behaves. I want AI to understand why a design works in one setting and fails in another so it can anticipate problems people miss when building software.
+
+As agents make more decisions on their own, we need to rethink what we test. An agent can take many valid paths to the same result, and the result alone can hide what happened along the way. Studying those decisions helps us identify what to teach the model and which safeguards to build into the system itself.
+
+[![From software testing through code models to autonomous agents. AI learns from program behaviour, and agent behaviour guides testing, training and secure design.]({{ site.url }}{{ site.baseurl }}/images/research-overview.svg)]({{ site.url }}{{ site.baseurl }}/images/research-overview.svg)
+
+My research has received the ACM TOSEM Outstanding Paper Award in 5 Years (2026), the ICSE Best Industry Challenge Paper Award (2025), the ML4CS Best Paper Award (2025) and the IEEE Computer Society TCSE Distinguished Paper Award at ICSME (2020). Google Scholar recorded **1,941 citations** and an h-index of 21 in December 2026.
 
 I earned my Ph.D. at the University of Luxembourg under [Prof. Yves Le Traon](https://scholar.google.com.sg/citations?user=DmGlmNEAAAAJ&hl=en&inst=14102473421921925766) and [Prof. Mike Papadakis](https://scholar.google.com/citations?user=4O3EolUAAAAJ&hl=el&inst=14102473421921925766). I then spent four years in Singapore's software-security research groups — as a Research Scientist at SMU with [Prof. Lingxiao Jiang](https://scholar.google.com.sg/citations?user=0hssXLPZL2YC&hl=en&inst=14102473421921925766), and as a Research Fellow at NTU with [Prof. Yang Liu](https://scholar.google.com.sg/citations?user=_Pvgwd0AAAAJ&hl=en&inst=14102473421921925766) and [Prof. Yi Li](https://scholar.google.ca/citations?user=B61QIUIAAAAJ). I serve as an Associate Editor of *Automated Software Engineering* and on the ACM TOSEM Review Committee.
 
 > I am always open to strong collaborators and motivated students. Reach me at [weima93@gmail.com](mailto:weima93@gmail.com).
 
 ### News
-- Our paper, **ProCURE: Addressing the Programming Concept Understanding Gap for Code Generation in LLMs via Concept-Aware Consistency Learning**, has been accepted by IJCAI 2026.
+
+- **ICSE 2027** has accepted **Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection** for presentation.
+- [Exploring Code Analysis: Zero-Shot Insights on Syntax and Semantics with LLMs](https://doi.org/10.1145/3818607) appeared in **ACM TOSEM**.
+- [Effective Fine-tuning for Low-resource Languages: A Case Study of Cangjie](https://doi.org/10.1007/s10664-026-10878-4) appeared in **EMSE**.
+- Our paper, [ProCURE: Addressing the Programming Concept Understanding Gap for Code Generation in LLMs via Concept-Aware Consistency Learning](https://doi.org/10.24963/ijcai.2026/529), has been accepted by IJCAI 2026.
 - Our paper, LIMR: Intent-Aware Mashup API Recommendation via LLM-Augmented Multi-Scale Fusion, was accepted by TSC.
 - One paper, Towards secure program partitioning for smart contracts with LLMs in-context learning, accepted by TSE.
 - I am invited as an APSEC 2026 PC member.
@@ -30,7 +40,7 @@ I earned my Ph.D. at the University of Luxembourg under [Prof. Yves Le Traon](ht
 - I am invited as an ICSE 2027 PC member.
 - My work, **Test Selection for Deep Learning Systems**, won the ACM TOSEM 2026 Outstanding Paper Award in 5 years.
 - Our work, AgentGuard, received the Best Paper Award at the 7th International Conference on Machine Learning for Cyber Security (ML4CS 2025).
-- One paper is accepted by SANER 2026.
+- [Temporal Requirement Formalization Using Large Language Models](https://doi.org/10.1109/saner67736.2026.00099) was accepted at **SANER 2026**.
 - Our paper, **Runtime Verification of Tactical Data Link**, received a Best Paper nomination at the ISSRE 2025 Industry Track.
 - I have joined the ACM TOSEM review committee.
 - Our paper, **Beyond Final Code: A Process-Oriented Error Analysis of Software Development Agents in Real-World GitHub Scenarios**, has been accepted by ICSE 2026.
@@ -39,25 +49,27 @@ I earned my Ph.D. at the University of Luxembourg under [Prof. Yves Le Traon](ht
 
 ### Research Interests
 
-#### **🔒 Cybersecurity Focus**
-- **Software Security & Vulnerability Detection**: Advanced techniques for identifying and mitigating security vulnerabilities in software systems
-- **Web3 & Blockchain Security**: Smart-contract auditing, DeFi governance analysis, and decentralized system security
-- **AI-Driven Security**: Leveraging machine learning for automated security analysis and threat detection
-- **Code Model Security**: Adversarial attacks and defenses for large language models in software engineering
+#### **🔧 AI for SE · Advancing Automation**
 
-#### **🔧 Software Engineering Excellence**
-- **Software Testing**: Mutation testing, fuzz testing, and comprehensive quality assurance methodologies
-- **Trustworthy AI**: Robustness evaluation, interpretability analysis, and reliable AI system deployment
-- **Code Intelligence**: Syntax-semantic modeling and controllability analysis of code foundation models
-- **Program Analysis**: Static and dynamic analysis techniques for software understanding and verification
+- **Program understanding and code generation.** Teaching models to use code, tests and design decisions to infer which behaviours to preserve when requirements change.
+- **Software testing and analysis.** Using past changes and program dependencies to select tests, reduce the cost of mutation testing and generate fuzz drivers.
+- **Software security.** Combining domain knowledge and auditing expertise to identify and explain smart contract vulnerabilities and software supply chain risks.
+- **Software verification.** Using language models to translate requirements into rules that we can check against a running system.
+
+#### **🔒 SE for AI · Assuring Autonomy**
+
+- **Testing AI systems.** Selecting inputs that expose errors and improve subsequent training when only a limited number of examples can be labelled.
+- **Understanding code models.** Studying whether models can distinguish changes in how code is written from changes in what it does, and how they generalise to unfamiliar projects.
+- **Verifying agent behaviour.** Checking whether agents follow user instructions and safety rules as they read external content, use tools and revise their plans.
+- **Secure agent design.** Designing systems that let agents adapt their plans while protecting data, maintaining essential services and recovering safely from errors.
 
 ### Security Highlights
 
-- **🏆 Awards & Recognition**: ACM TOSEM 2026 Outstanding Paper Award in 5 Years; ML4CS 2025 Best Paper Award; ICSE 2025 Industry Track Best Paper Award; ICSME 2020 Distinguished Paper Award
-- **🔍 Audit & Governance**: Explainable findings and auditor workflows for smart-contract security; Large-scale empirical study across major DeFi applications
-- **🛡️ Industry Transfer**: **Code knowledge-graph fuzzing** and **root-cause analysis**
-- **🤖 MazeBreaker**: Multi-agent RL for dynamic jailbreaking of LLM defenses (ICSE 2026)
-- **⚡ LLM for Security**: Attacking and hardening code models; secure software supply chain; trustworthy/robust AI for code & systems
+- **🔍 Agent security** · [Beyond Final Code](https://doi.org/10.1145/3744916.3773140) followed eight coding agents across 500 GitHub issues. *Compare the Effects, Not the Run* (ICSE 2027, accepted) compares runs with and without hidden instructions to detect changes in access rights, data flows and system state.
+- **🛡️ Smart contract auditing** · [iAudit](https://doi.org/10.1109/icse55347.2025.00027) detects vulnerabilities and explains their causes. MetaTrust Labs integrated it into TrustLLM. Related studies examine DeFi governance and fraud.
+- **🔧 Automated testing** · [CKGFuzzer](https://doi.org/10.1109/icse-companion66252.2025.00079) generates fuzz drivers from code knowledge graphs. [Arash](https://doi.org/10.1145/3811034) investigates the causes of crashes during fuzz driver generation.
+- **🤖 AI security** · [MazeBreaker](https://doi.org/10.1145/3744916.3764558) uses multi-agent reinforcement learning to evaluate the security defences of language models.
+- **📦 Software supply chain security** · [AgentGuard](https://doi.org/10.1007/978-981-95-7820-7_5) and [ConfuScope](https://doi.org/10.1109/tse.2026.3721700) investigate how to detect package confusion risks.
 
 ### Academic Appointments
 
@@ -75,4 +87,4 @@ I earned my Ph.D. at the University of Luxembourg under [Prof. Yves Le Traon](ht
 
 # Publications
 
-Selected work is listed on the [publications page](/publications/); see my [Google Scholar profile](https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en) for the complete list.
+Selected work is listed on the [publications page]({{ site.url }}{{ site.baseurl }}/publications/); see my [Google Scholar profile](https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en) for the complete list.

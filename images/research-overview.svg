@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" role="img" aria-labelledby="title desc" lang="en">
+<title id="title">Advancing Automation, Assuring Autonomy</title>
+<desc id="desc">Research from software testing through code models to autonomous agents. AI generates and tests software. Studying agent behaviour informs new tests, model training and safer design.</desc>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial,sans-serif;text-anchor:middle;fill:#203840}
+.heading{font-size:29px;font-weight:650} .key{fill:#086c70;font-weight:750} .label{font-size:24px;font-weight:650} .work{font-size:19px;fill:#53656d} .why{font-size:22px;fill:#235e63}
+.icon{stroke:#106b70;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+@media(max-width:510px){.label{font-size:27px}.work{font-size:22px}.why{font-size:25px}.heading{font-size:33px}}
+</style>
+<defs>
+<marker id="tip" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path fill="#128083" d="M0 0 6.5 3.5 0 7 1.7 3.5Z"/></marker>
+<g id="arc"><path d="M155 126 Q155 96 197 96 H763 Q805 96 805 126" fill="none" stroke="#128083" stroke-width="3.3" marker-end="url(#tip)"/></g>
+<g id="step" stroke="#8eaaae" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0H139m-11 -9 11 9-11 9"/></g>
+</defs>
+<rect width="960" height="476" fill="white"/>
+<text x="480" y="38" class="heading"><tspan class="key">AI for SE</tspan>  ·  Advancing Automation</text>
+<text x="480" y="74" class="why">AI learns from software behaviour to generate, test and audit code</text>
+<use href="#arc"/><use href="#arc" transform="translate(960 476) rotate(180)"/>
+<use href="#step" x="248" y="185"/><use href="#step" x="573" y="185"/>
+<g class="icon" transform="translate(155 185)">
+<circle r="43" fill="#e6f4f3" stroke="none"/>
+<rect x="-21" y="-24" width="42" height="48" rx="5"/>
+<path d="M-13 -12l3 3 6 -7M4 -12h9 M-13 0l3 3 6 -7M4 0h9 M-13 9l6 6m0 -6 -6 6M4 12h9"/>
+</g>
+<g class="icon" transform="translate(480 185)">
+<circle r="43" fill="#e6f4f3" stroke="none"/>
+<path d="M-17 -10 -28 0 -17 10 M17 -10 28 0 17 10 M-5 -17 6 0 -5 17"/>
+<g fill="white"><circle cx="-5" cy="-17" r="5"/><circle cx="6" cy="0" r="5"/><circle cx="-5" cy="17" r="5"/></g>
+</g>
+<g class="icon" transform="translate(805 185)">
+<circle r="43" fill="#e6f4f3" stroke="none"/>
+<path d="M-23 0H-6V-16H14 M-6 0V15H4 M8 -22l7 6 -7 6"/>
+<circle cx="-25" cy="0" r="5" fill="white"/>
+<path d="M16 1Q22 5 29 6V14Q29 22 16 29Q3 22 3 14V6Q10 5 16 1Z" fill="white"/>
+<path d="M10 14l4 4 8 -9"/>
+</g>
+<text class="label" x="155" y="265">Software testing</text>
+<text class="work" x="155" y="298">Mutation testing</text>
+<text class="work" x="155" y="325">Test selection and generation</text>
+<text class="label" x="480" y="265">Code models</text>
+<text class="work" x="480" y="298">Program understanding</text>
+<text class="work" x="480" y="325">Code generation and auditing</text>
+<text class="label" x="805" y="265">Autonomous agents</text>
+<text class="work" x="805" y="298">Behaviour verification</text>
+<text class="work" x="805" y="325">Secure agent design</text>
+<text x="480" y="417" class="why">Agent behaviour guides testing, model training and safer design</text>
+<text x="480" y="458" class="heading"><tspan class="key">SE for AI</tspan>  ·  Assuring Autonomy</text>
+</svg>
