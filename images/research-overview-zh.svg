@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 476" role="img" aria-labelledby="title desc" lang="zh">
 <title id="title">推进软件工程自动化，保障自主软件安全可靠地运行</title>
-<desc id="desc">研究从软件测试延伸到代码模型和自主智能体。AI 生成和测试软件，分析智能体行为又能指导测试、模型训练和系统设计。</desc>
+<desc id="desc">软件质量与安全、代码智能和自主软件。工程经验帮助 AI 设计和验证软件，评估结果指导模型训练与系统设计。</desc>
 <style>
 text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial,sans-serif;text-anchor:middle;fill:#203840}
 .heading{font-size:29px;font-weight:650} .key{fill:#086c70;font-weight:750} .label{font-size:24px;font-weight:650} .work{font-size:19px;fill:#53656d} .why{font-size:22px;fill:#235e63}
@@ -9,14 +9,12 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial
 </style>
 <defs>
 <marker id="tip" markerWidth="7" markerHeight="7" refX="5.5" refY="3.5" orient="auto"><path fill="#128083" d="M0 0 6.5 3.5 0 7 1.7 3.5Z"/></marker>
-<g id="arc"><path d="M155 126 Q155 96 197 96 H763 Q805 96 805 126" fill="none" stroke="#128083" stroke-width="3.3" marker-end="url(#tip)"/></g>
-<g id="step" stroke="#8eaaae" stroke-width="2.7" fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M0 0H139m-11 -9 11 9-11 9"/></g>
+<g id="arc"><path d="M155 126 Q155 96 197 96 H763 Q805 96 805 126" fill="none" stroke="#128083" stroke-width="3.3" marker-end="url(#tip)"/><path d="M480 96 V126" stroke="#128083" stroke-width="3.3" marker-end="url(#tip)"/></g>
 </defs>
 <rect width="960" height="476" fill="white"/>
 <text x="480" y="38" class="heading"><tspan class="key">AI for SE</tspan>  ·  推进软件工程自动化</text>
-<text x="480" y="74" class="why">AI 从程序行为中学习，生成代码、编写测试、审计软件</text>
+<text x="480" y="74" class="why">AI 从工程经验中学习，改进软件设计、开发与验证</text>
 <use href="#arc"/><use href="#arc" transform="translate(960 476) rotate(180)"/>
-<use href="#step" x="248" y="185"/><use href="#step" x="573" y="185"/>
 <g class="icon" transform="translate(155 185)">
 <circle r="43" fill="#e6f4f3" stroke="none"/>
 <rect x="-21" y="-24" width="42" height="48" rx="5"/>
@@ -34,15 +32,15 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC",Arial
 <path d="M16 1Q22 5 29 6V14Q29 22 16 29Q3 22 3 14V6Q10 5 16 1Z" fill="white"/>
 <path d="M10 14l4 4 8 -9"/>
 </g>
-<text class="label" x="155" y="265">软件测试</text>
-<text class="work" x="155" y="298">变异测试</text>
-<text class="work" x="155" y="325">测试用例选择与生成</text>
-<text class="label" x="480" y="265">代码模型</text>
+<text class="label" x="155" y="265">软件质量与安全</text>
+<text class="work" x="155" y="298">测试与验证</text>
+<text class="work" x="155" y="325">漏洞分析</text>
+<text class="label" x="480" y="265">代码智能</text>
 <text class="work" x="480" y="298">程序理解</text>
-<text class="work" x="480" y="325">代码生成与安全审计</text>
-<text class="label" x="805" y="265">自主智能体</text>
-<text class="work" x="805" y="298">行为验证</text>
+<text class="work" x="480" y="325">代码生成</text>
+<text class="label" x="805" y="265">自主软件</text>
+<text class="work" x="805" y="298">可靠性与安全性</text>
 <text class="work" x="805" y="325">智能体安全设计</text>
-<text x="480" y="417" class="why">分析智能体行为，改进测试、模型训练与安全设计</text>
+<text x="480" y="417" class="why">评估揭示模型的局限，指导模型训练与自主系统设计</text>
 <text x="480" y="458" class="heading"><tspan class="key">SE for AI</tspan>  ·  保障自主软件安全可靠地运行</text>
 </svg>
