@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Wei Ma"
 title_separator          : "-"
 name                     : &name "Wei Ma"
-description              : &description "Wei Ma, Associate Senior Lecturer at Blekinge Institute of Technology. Research in software engineering, AI and cybersecurity."
+description              : &description "Research Fellow, Singapore Management University"
 url                      : https://marvinmw.github.io/weima # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Marvinmw/weima"
@@ -79,11 +79,11 @@ analytics:
 author:
   name             : "Wei Ma"
   avatar           : "weima.jpg"
-  bio              : "Associate Senior Lecturer in Software Engineering"
-  location         : "Sweden"
-  employer         : "Blekinge Institute of Technology"
+  bio              : "A Coder, A Researcher, A Scientist"
+  location         : "Singapore"
+  employer         : 
   googlescholar    : "https://scholar.google.com/citations?user=ZubTNs0AAAAJ&hl=en"
-  email            : "wei.ma@bth.se"
+  email            : "weima93@gmail.com"
   uri              : 
   bitbucket        :
   codepen          :
@@ -186,7 +186,7 @@ sass:
 permalink: /:categories/:title/
 # paginate: 5 # amount of posts to show
 # paginate_path: /page:num/
-timezone: Europe/Stockholm
+timezone: Asia/Singapore
 
 
 # Plugins
